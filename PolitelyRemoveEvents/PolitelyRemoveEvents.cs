@@ -38,35 +38,45 @@ public class PolitelyRemoveEvents(SeasonalEventConfig seasonalEventConfig, ModHe
                 case SeasonalEventType.Christmas:
                 {
                     if (_config is { DisableChristmas: true })
+                    {
                         seasonalEvent.Enabled = false;
+                    }
                     break;
                 }
                 
                 case SeasonalEventType.Halloween:
                 {
                     if (_config is { DisableHalloween: true })
+                    {
                         seasonalEvent.Enabled = false;
+                    }
                     break;
                 }
 
                 case SeasonalEventType.NewYears:
                 {
-                    if(_config is { DisableNewYears: true }) 
+                    if(_config is { DisableNewYears: true })
+                    {
                         seasonalEvent.Enabled = false;
+                    }
                     break;
                 }
                 
                 case SeasonalEventType.Promo:
                 {
                     if(_config is { DisablePromo: true })
+                    {
                         seasonalEvent.Enabled = false;
+                    }
                     break;
                 }
 
                 case SeasonalEventType.AprilFools:
                 {
-                    if(_config is { DisableAprilFools: true }) 
+                    if(_config is { DisableAprilFools: true })
+                    {
                         seasonalEvent.Enabled = false;
+                    }
                     break;
                 }
                 
